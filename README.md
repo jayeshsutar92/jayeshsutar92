@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=2000&color=A78BFA&center=true&vCenter=true&width=750&lines=Hello+%F0%9F%91%8B;Hola+%F0%9F%91%8B;Bonjour+%F0%9F%91%8B;Hey+everyone%2C+I%27m+Jay+%E2%80%94+welcome+to+my+GitHub+%F0%9F%9A%80" alt="Animated greeting" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=2000&color=A78BFA&center=true&vCenter=true&width=750&lines=Hello+%F0%9F%91%8B;Hola+%F0%9F%91%8B;Bonjour+%F0%9F%91%8B;Hey+everyone%2C+I%27m+Jay+%E2%80%94+welcome+to+my+GitHub+%F0%9F%99%8F" alt="Animated greeting" />
 
   <p><em>"Let it happen"</em> — Kevin Parker (Tame Impala)</p>
 
