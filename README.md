@@ -1,15 +1,21 @@
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=jayeshsutar92&color=blueviolet&style=flat-square" alt="Profile Views" />
-  <a href="https://linkedin.com/in/jayeshsutar89951825a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://my-portfolio-theta-henna-16.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:jayeshsutar312@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/jayeshsutar92?tab=followers"><img src="https://img.shields.io/github/followers/jayeshsutar92?style=flat-square&logo=github&color=1f2428&labelColor=0d1117" alt="GitHub Followers" /></a>
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=2000&color=A78BFA&center=true&vCenter=true&width=750&lines=Hello+%F0%9F%91%8B;Hola+%F0%9F%91%8B;Bonjour+%F0%9F%91%8B;Hey+everyone%2C+I%27m+Jay+%E2%80%94+welcome+to+my+GitHub+%F0%9F%9A%80" alt="Animated greeting" />
+
+  <p><em>"Let it happen"</em> — Kevin Parker (Tame Impala)</p>
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=jayeshsutar92&color=blueviolet&style=flat-square" alt="Profile Views" />
+    <a href="https://linkedin.com/in/jayeshsutar89951825a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://my-portfolio-theta-henna-16.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="mailto:jayeshsutar312@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/jayeshsutar92?tab=followers"><img src="https://img.shields.io/github/followers/jayeshsutar92?style=flat-square&logo=github&color=1f2428&labelColor=0d1117" alt="GitHub Followers" /></a>
+  </p>
+</div>
 
 ```ts
 // jayesh.ts
 const jayesh = {
-  name: "Jayesh Sutar",
+  name: "Jay",
   role: "Software Engineer",
   location: "Mumbai, Maharashtra, India",
   education: "B.E. in Information Technology (2022–2026)",
@@ -75,7 +81,7 @@ const jayesh = {
 
 ### Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/jayeshsutar89951825a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://my-portfolio-theta-henna-16.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:jayeshsutar312@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
